@@ -84,8 +84,8 @@ function App() {
                         </a>
                         <Typography noWrap component='nav' className={`${resStyles('header_nav', resolution)}`}>
                             <Toolbar className={resStyles("nav_block", resolution)}>
-                                <Link to="/"><PinkButton sx={buttonStyles} startIcon={<DiamondRoundedIcon style={{ marginRight: '4px' }} />}>SUBSCRIPTIONS</PinkButton></Link>
-                                <Link to="/scripts"><BlueButton sx={buttonStyles} startIcon={<CodeRoundedIcon style={{ marginRight: '4px' }} />}>SCRIPTS</BlueButton></Link>
+                                <Link to="/signup"><PinkButton sx={buttonStyles} startIcon={<DiamondRoundedIcon style={{ marginRight: '4px' }} />}>Create Account</PinkButton></Link>
+                                <Link to="/login"><BlueButton sx={buttonStyles} startIcon={<Person2RoundedIcon style={{ marginRight: '4px' }} />}>Login Account</BlueButton></Link>
                             </Toolbar>
 
                             <span style={{ fontSize: '32px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>|</span>
@@ -125,10 +125,10 @@ function App() {
                                 }}
                             >
                                 <MenuItem sx={{ padding: '10px 36px' }} onClick={handleCloseBurgerMenu}>
-                                    <DiamondRoundedIcon style={{ marginRight: '12px', fontSize: '20px' }} /> <span style={{ fontSize: '20px' }}>SUBSCRIPTIONS</span>
+                                    <DiamondRoundedIcon style={{ marginRight: '12px', fontSize: '20px' }} /> <span style={{ fontSize: '20px' }}>CREATE ACCOUNT</span>
                                 </MenuItem>
                                 <MenuItem sx={{ padding: '10px 36px' }} onClick={handleCloseBurgerMenu}>
-                                    <CodeRoundedIcon style={{ marginRight: '12px', fontSize: '20px' }} /> <span style={{ fontSize: '20px' }}>SCRIPTS</span>
+                                    <Person2RoundedIcon style={{ marginRight: '12px', fontSize: '20px' }} /> <span style={{ fontSize: '20px' }}>LOGIN ACCOUNT</span>
                                 </MenuItem>
                                 <MenuItem sx={{ padding: '10px 36px' }} onClick={handleCloseBurgerMenu}>
                                     <Person2RoundedIcon style={{ marginRight: '12px', fontSize: '20px' }} /> <span style={{ fontSize: '20px' }}>SUPPORT</span>
